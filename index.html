@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F1E7">
+  <meta name="description" content="Portfolio of Kolisi Hemalatha, a computer science student learning C and Python.">
+  <title>Kolisi Hemalatha — CS Student</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Kolisi Hemalatha, home">KH<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+        <span class="theme-toggle__label">Dark</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Computer science student</p>
+        <h1 id="hero-title">Kolisi<br><em>Hemalatha</em></h1>
+        <div class="hero-bottom">
+          <p class="hero-intro">Learning how thoughtful code can make everyday ideas useful.</p>
+          <a class="text-link hero-link" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+
+      <figure class="hero-portrait">
+        <img src="photo.jpg" alt="Portrait of Kolisi Hemalatha">
+        <figcaption><span>01 / 05</span><span>Currently learning</span></figcaption>
+      </figure>
+
+      <span class="hero-index" aria-hidden="true">PORTFOLIO&nbsp; — &nbsp;2026</span>
+    </section>
+
+    <section class="about section-shell reveal" id="about" aria-labelledby="about-title">
+      <div class="section-label">
+        <span>01</span>
+        <span>About</span>
+      </div>
+      <div class="about-content">
+        <h2 id="about-title">Curiosity, built<br>one line at a time.</h2>
+        <div class="about-text">
+          <p>I’m Kolisi Hemalatha, a computer science student building my foundation in programming and web development.</p>
+          <p>I know C and Python, and I’m learning HTML, CSS, and JavaScript as I work on projects that connect technology with everyday needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-shell reveal" id="skills" aria-labelledby="skills-title">
+      <div class="section-label">
+        <span>02</span>
+        <span>Skills</span>
+      </div>
+      <div class="skills-content">
+        <h2 id="skills-title">Tools &amp;<br>foundations</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Web</h3>
+            <p>HTML · CSS · JavaScript</p>
+          </div>
+          <div class="skill-group">
+            <h3>Programming</h3>
+            <p>C · Python</p>
+          </div>
+          <div class="skill-group">
+            <h3>Exploring</h3>
+            <p>Building practical projects and learning as I go</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-shell reveal" id="projects" aria-labelledby="projects-title">
+      <div class="section-label">
+        <span>03</span>
+        <span>Selected projects</span>
+      </div>
+      <div class="projects-content">
+        <div class="projects-heading">
+          <h2 id="projects-title">Work in<br>progress<span>.</span></h2>
+          <p>A couple of ideas I’ve been working on.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-row">
+            <span class="project-number">01</span>
+            <div class="project-details">
+              <h3>womenSafety</h3>
+              <p>A project focused on women’s safety.</p>
+            </div>
+            <span class="project-type">Project</span>
+          </article>
+
+          <article class="project-row">
+            <span class="project-number">02</span>
+            <div class="project-details">
+              <h3>Smart Waste<br class="desktop-break"> Management</h3>
+              <p>A project about managing waste more thoughtfully.</p>
+            </div>
+            <span class="project-type">Project</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-shell reveal" id="contact" aria-labelledby="contact-title">
+      <div class="section-label">
+        <span>04</span>
+        <span>Contact</span>
+      </div>
+      <div class="contact-content">
+        <p class="eyebrow">Have a question or an idea?</p>
+        <h2 id="contact-title">Let’s start<br>a conversation.</h2>
+        <a class="email-link" href="mailto:hemalathakolisi@gmail.com">hemalathakolisi@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="social-links" aria-label="Social links">
+          <span>Find me on</span>
+          <span class="social-placeholder">LinkedIn <small>URL not provided</small></span>
+          <span class="social-placeholder">GitHub <small>URL not provided</small></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="wordmark" href="#home" aria-label="Back to top">KH<span>.</span></a>
+    <p>Kolisi Hemalatha <span>·</span> Portfolio</p>
+    <a class="back-top text-link" href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
